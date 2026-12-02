@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /c-labo/
+
+Sitemap: https://aveccarnet.fr/sitemap.xml

@@ -69,6 +69,7 @@
   function counterRows(orders) {
     return orders.map((order) => ({
       name: order.name || "—",
+      phone: order.phone || "",
       items: orderItems(order).map((item) => ({
         product: item.product || "—",
         size: sizeLabel(item.size),
@@ -100,7 +101,7 @@
       : ["(aucune commande)"];
     const rows = data.rows.length
       ? data.rows.flatMap((row) => [
-          `${row.name} · ${row.time} · ${row.amount}`,
+          `${row.name}${row.phone ? ` · ${row.phone}` : ""} · ${row.time} · ${row.amount}`,
           ...(row.items.length
             ? row.items.map((item) => {
                 const qty = item.qty > 1 ? ` × ${item.qty}` : "";
@@ -172,7 +173,7 @@
                 : "";
             return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid ${LINE};border-collapse:collapse;">
               <tr style="background:${CRUST};">
-                <td style="padding:11px 14px;font-family:${SANS};font-size:15px;font-weight:600;color:${CRUST_FG};white-space:nowrap;">${escapeHtml(row.name)}</td>
+                <td style="padding:11px 14px;font-family:${SANS};font-size:15px;font-weight:600;color:${CRUST_FG};">${escapeHtml(row.name)}${row.phone ? `<br><span style="font-weight:400;font-size:13px;">${escapeHtml(row.phone)}</span>` : ""}</td>
                 <td align="right" colspan="2" style="padding:11px 14px;font-family:${SANS};font-size:13px;color:${CRUST_FG};white-space:nowrap;">${escapeHtml(row.time)} · <span style="font-family:${SERIF};font-size:16px;">${escapeHtml(row.amount)}</span></td>
               </tr>
               ${items}
