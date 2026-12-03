@@ -48,7 +48,7 @@
 
   function sizeLabel(size) {
     if (!size) return "—";
-    return /personne/i.test(String(size)) ? String(size) : `${size} personnes`;
+    return /personne|pi[eè]ce/i.test(String(size)) ? String(size) : `${size} personnes`;
   }
 
   function productionLines(orders) {

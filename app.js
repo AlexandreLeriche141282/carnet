@@ -52,6 +52,11 @@ function renderChoices() {
   syncVariants();
   const p = currentProduct();
 
+  const sizeTitle = document.getElementById("size-title");
+  const flavorTitle = document.getElementById("flavor-title");
+  if (sizeTitle) sizeTitle.textContent = p.sizeTitle || "Taille";
+  if (flavorTitle) flavorTitle.textContent = p.flavorTitle || "Le parfum";
+
   document.getElementById("products").innerHTML = catalog
     .map(
       (item) => `
@@ -99,11 +104,12 @@ function renderChoices() {
 function currentLine() {
   const p = currentProduct();
   const flavor = currentFlavor();
+  const size = p.sizes.find((s) => s.id === state.size) || p.sizes[0];
   return {
-    id: `${p.id}-${state.size}-${flavorId(flavor)}`,
+    id: `${p.id}-${size.id}-${flavorId(flavor)}`,
     productId: p.id,
     product: p.name,
-    size: state.size,
+    size: size.label,
     flavor: flavorName(flavor),
     composition: flavorLayers(flavor).join(" · "),
     photo: flavorPhoto(flavor, p),

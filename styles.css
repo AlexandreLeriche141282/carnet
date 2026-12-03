@@ -1,5 +1,5 @@
 :root {
-  --bg: #f6efe3;
+  --bg: #fcf6ec;
   --paper: #fffdf7;
   --ink: #2d1d14;
   --muted: #715f53;
@@ -17,9 +17,9 @@
   --shadow-photo: 0 25px 50px -12px rgba(45, 29, 20, 0.28);
   --radius: 0.75rem;
   --radius-card: 1rem;
-  --serif: "Syne", sans-serif;
-  --sans: "Syne", sans-serif;
-  --para: "Figtree", sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Figtree", system-ui, sans-serif;
+  --brand: "Syne", sans-serif;
 }
 
 * {
@@ -40,17 +40,6 @@ html {
 body {
   font-family: var(--sans);
   color: var(--ink);
-}
-
-p {
-  font-family: var(--para);
-}
-
-.eyebrow,
-.kicker,
-.nav-kicker,
-.home-lead-title {
-  font-family: var(--sans);
 }
 
 a {
@@ -185,7 +174,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0;
-  font-family: var(--serif);
+  font-family: var(--brand);
   font-size: 26px;
   font-weight: 500;
   text-decoration: none;
@@ -2327,7 +2316,7 @@ html.in-frame .mast,
   height: 92px;
   object-fit: contain;
   border-radius: 12px;
-  background: #f7f9fb;
+  background: var(--secondary);
 }
 
 .flavor-card strong {
@@ -2862,6 +2851,10 @@ body.home .section-title {
   max-width: 18ch;
 }
 
+body.home #probleme .section-title {
+  max-width: 14em;
+}
+
 body.home .intro {
   margin: 0 0 28px;
   max-width: 40rem;
@@ -2912,8 +2905,8 @@ body.home .btn-main {
 .home-hero h1 {
   margin: 0;
   font-family: var(--serif);
-  font-weight: 700;
-  font-size: clamp(32px, 4.6vw, 54px);
+  font-weight: 500;
+  font-size: clamp(38px, 5.2vw, 62px);
   letter-spacing: -0.02em;
   line-height: 1.12;
 }
@@ -2931,7 +2924,7 @@ body.home .btn-main {
   background: var(--secondary);
   border-radius: 1rem;
   box-shadow: var(--shadow);
-  font-family: var(--para);
+  font-family: var(--serif);
   font-weight: 500;
   font-style: italic;
   letter-spacing: -0.02em;
@@ -3107,8 +3100,8 @@ body.home .btn-main {
 
 .home-faults {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 40px;
   margin: 0;
   padding: 0;
   list-style: none;

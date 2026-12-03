@@ -110,6 +110,22 @@ const catalog = [
     ],
   },
   {
+    id: "viennoiserie",
+    name: "Viennoiserie",
+    detail: "Tous les jours",
+    photo: "assets/croissant.png",
+    sizeTitle: "Quantité",
+    flavorTitle: "La viennoiserie",
+    sizes: [
+      { id: "6", label: "6 pièces", detail: "", price: 8 },
+      { id: "12", label: "12 pièces", detail: "", price: 14 },
+    ],
+    flavors: [
+      { id: "croissant", name: "Croissant", photo: "assets/croissant.png", layers: ["Pâte feuilletée", "Beurre"] },
+      { id: "pain-au-chocolat", name: "Pain au chocolat", photo: "assets/pain-au-chocolat.png", layers: ["Pâte feuilletée", "Bâtons de chocolat"] },
+    ],
+  },
+  {
     id: "buche",
     name: "Bûche",
     detail: "Fêtes",
@@ -238,9 +254,16 @@ function itemQty(item) {
   return item.qty || 1;
 }
 
+function formatSize(size) {
+  if (!size) return "";
+  const s = String(size);
+  if (/personne|pi[eè]ce/i.test(s)) return s;
+  return `${s} personnes`;
+}
+
 function itemLabel(item) {
   const qty = itemQty(item) > 1 ? ` × ${itemQty(item)}` : "";
-  return [item.product, item.size ? `${item.size} personnes` : "", item.flavor].filter(Boolean).join(" · ") + qty;
+  return [item.product, formatSize(item.size), item.flavor].filter(Boolean).join(" · ") + qty;
 }
 
 function orderItems(o) {

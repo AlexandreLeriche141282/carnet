@@ -9,14 +9,15 @@ Le site doit donner l’impression d’une fiche de boulangerie, pas d’une app
 
 ## Polices (deux seulement)
 
-- **Syne** 400/500/600/700 (`--sans` / `--serif`) : titres, logo « Carnet. », nav, boutons, grands nombres, prix. `letter-spacing: -0.02em`. `font-family: "Syne", sans-serif`.
-- **Figtree** 400/500/600 (`--para`) : paragraphes uniquement. `font-family: "Figtree", sans-serif`.
-- Pas de 700 sur du corps. Pas de 3e police (Poppins, Inter, Jakarta, Outfit, Roboto).
+- **Fraunces** 500/700 (`--serif`) : titres, grands nombres, prix, citation en italique. `letter-spacing: -0.02em`. Pas de graisse 600.
+- **Figtree** 400/500/600 (`--sans`) : tout le texte. Le body l’utilise déjà.
+- **Syne** 500/700 (`--brand`) : uniquement le mot « Carnet. » dans `.brand`.
+- Pas de 700 sur du corps. Pas d’autre police (Inter, Poppins, Jakarta, Outfit, Roboto).
 
 ## Palette (jetons CSS uniquement, jamais de hex dans le HTML)
 
 | Rôle | Jeton | Hex |
-| Fond | `--bg` | `#f6efe3` |
+| Fond | `--bg` | `#fcf6ec` |
 | Texte | `--ink` | `#2d1d14` |
 | Carte | `--paper` | `#fffdf7` |
 | Action | `--accent` | `#ae5528` |
