@@ -1,5 +1,5 @@
 :root {
-  --bg: #fcf6ec;
+  --bg: #fffbf8;
   --paper: #fffdf7;
   --ink: #2d1d14;
   --muted: #715f53;
@@ -235,6 +235,7 @@ a {
   border-radius: 0;
   display: block;
   align-self: center;
+  object-fit: contain;
 }
 
 .brand-mark {

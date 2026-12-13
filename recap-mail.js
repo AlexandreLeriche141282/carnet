@@ -1,5 +1,5 @@
 (function (root) {
-  const BG = "#fcf6ec";
+  const BG = "#fffbf8";
   const INK = "#2d1d14";
   const PAPER = "#fffdf7";
   const ACCENT = "#ae5528";
