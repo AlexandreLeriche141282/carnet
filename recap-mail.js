@@ -2,7 +2,7 @@
   const BG = "#fffbf8";
   const INK = "#2d1d14";
   const PAPER = "#fffdf7";
-  const ACCENT = "#ae5528";
+  const ACCENT = "#c25a27";
   const SECONDARY = "#f3e6d2";
   const CRUST = "#352118";
   const CRUST_FG = "#f6ede0";
@@ -10,13 +10,15 @@
   const LINE = "#e1d6c6";
   const SANS = "Arial, Helvetica, sans-serif";
   const SERIF = "Georgia, 'Times New Roman', Times, serif";
+  const BRAND_URL = "https://aveccarnet.fr/";
+  const BRAND_LOGO = "https://alexandreleriche141282.github.io/carnet/assets/logo-carnet.png?v=7";
 
   function shop() {
     const cfg = root.CARNET_SHOP || {};
     return {
       name: cfg.name || "Léonard",
       logoUrl: cfg.logoUrl || "https://alexandreleriche141282.github.io/carnet/assets/logo-leonardd.png?v=2",
-      laboUrl: cfg.laboUrl || "https://alexandreleriche141282.github.io/carnet/labo.html",
+      laboUrl: cfg.laboUrl || "https://aveccarnet.fr/labo.html",
     };
   }
 
@@ -244,7 +246,11 @@
             </td>
           </tr>
         </table>
-        <p style="margin:14px 0 0;font-family:${SERIF};font-size:14px;color:${MUTED};letter-spacing:-0.02em;">Carnet.</p>
+        <p style="margin:20px 0 0;text-align:center;">
+          <a href="${BRAND_URL}" style="text-decoration:none;">
+            <img src="${BRAND_LOGO}" width="52" height="52" alt="Carnet." style="display:block;margin:0 auto;border:0;width:52px;height:52px;">
+          </a>
+        </p>
       </td>
     </tr>
   </table>

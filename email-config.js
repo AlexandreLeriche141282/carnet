@@ -12,5 +12,5 @@ window.CARNET_STORE = {
 window.CARNET_SHOP = {
   name: "Léonard",
   logoUrl: "https://alexandreleriche141282.github.io/carnet/assets/logo-leonardd.png?v=2",
-  laboUrl: "https://alexandreleriche141282.github.io/carnet/labo.html",
+  laboUrl: "https://aveccarnet.fr/labo.html",
 };
